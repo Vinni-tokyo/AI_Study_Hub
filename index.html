@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Hub - Gemini 학습 자료</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #00d9ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #8892b0;
+            font-size: 1.2rem;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 30px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #00d9ff;
+        }
+
+        .stat-label {
+            color: #8892b0;
+            font-size: 0.9rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #00d9ff;
+            box-shadow: 0 20px 40px rgba(0, 217, 255, 0.2);
+        }
+
+        .card-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #00d9ff, #00ff88);
+            color: #1a1a2e;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .card-description {
+            color: #8892b0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .card-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: rgba(0, 217, 255, 0.15);
+            color: #00d9ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .card-footer {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .source {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #8892b0;
+            font-size: 0.85rem;
+        }
+
+        .gemini-icon {
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(135deg, #4285f4, #34a853, #fbbc05, #ea4335);
+            border-radius: 50%;
+        }
+
+        .arrow {
+            color: #00d9ff;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #8892b0;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Study Hub</h1>
+            <p class="subtitle">Google Gemini와 함께하는 AI/ML 학습 자료 모음</p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">학습 자료</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Gemini</div>
+                    <div class="stat-label">학습 플랫폼</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="cards-grid">
+            <a href="https://gemini.google.com/share/a4a8327d1cfd" target="_blank" class="card">
+                <span class="card-number">1</span>
+                <h2 class="card-title">OpenBadge 추천 시스템 학습 가이드</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/1d7f161c0109" target="_blank" class="card">
+                <span class="card-number">2</span>
+                <h2 class="card-title">JAX가 무엇인가요?</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/09eb889c9847" target="_blank" class="card">
+                <span class="card-number">3</span>
+                <h2 class="card-title">Patience가 무엇인가요?</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/0dbbfda88f81" target="_blank" class="card">
+                <span class="card-number">4</span>
+                <h2 class="card-title">LOO 인터랙티브 학습</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/1aa389351eee" target="_blank" class="card">
+                <span class="card-number">5</span>
+                <h2 class="card-title">AI 추천 지표 마스터</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/2b00ba8a44ae" target="_blank" class="card">
+                <span class="card-number">6</span>
+                <h2 class="card-title">AI 추천의 비밀: BPR 연구소</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/b841043cb55e" target="_blank" class="card">
+                <span class="card-number">7</span>
+                <h2 class="card-title">AI의 상전이(Phase Transition)란?</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/5e050a617fe2" target="_blank" class="card">
+                <span class="card-number">8</span>
+                <h2 class="card-title">퍼콜레이션 전이(Percolation Transition)</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="https://gemini.google.com/share/42df8560106a" target="_blank" class="card">
+                <span class="card-number">9</span>
+                <h2 class="card-title">멱법칙(Power Law) 이해하기</h2>
+                <div class="card-footer">
+                    <div class="source">
+                        <div class="gemini-icon"></div>
+                        <span>Google Gemini</span>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+        </main>
+
+        <footer>
+            <p>BadgeLens AI Study Hub | Last Updated: 2024.12</p>
+        </footer>
+    </div>
+</body>
+</html>
